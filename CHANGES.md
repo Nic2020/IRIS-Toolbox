@@ -1,9 +1,18 @@
-# Changes from upstream
+# Changelog
 
-This fork follows [semantic versioning](https://semver.org). Each entry lists what differs from
-the upstream Iris Toolbox for Matlab
-([IRIS-Solutions-Team/IRIS-Toolbox](https://github.com/IRIS-Solutions-Team/IRIS-Toolbox)).
-The original release number reported by `iris.release` stays 20230622.
+All changes to the toolbox since the upstream Iris Toolbox for Matlab
+([IRIS-Solutions-Team/IRIS-Toolbox](https://github.com/IRIS-Solutions-Team/IRIS-Toolbox)),
+following [semantic versioning](https://semver.org). The release number reported by
+`iris.release` stays 20230622.
+
+## Unreleased
+
+- Tests in `tests/`, written with the Matlab unit test framework, run with `buildtool test`
+  (new `buildfile.m`); first test file `test_kalman_triangular.m` for the `Triangular` option.
+  How to add a test: `tests/README.md`.
+- Runnable examples in `examples/`: `demo_equation_order.m` and `demo_equation_order_panel.m`.
+- `iris.startup` no longer puts the folders `tests` and `examples` on the search path
+  (`+iris/pathManager.m`).
 
 ## 1.0.0 (2026-12-12)
 
