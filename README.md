@@ -1,4 +1,23 @@
 
+> [!NOTE]
+> **This is an unofficial, independently maintained fork of the Iris Toolbox for Matlab.**
+> It is a personal project. It is not affiliated with, supported by or endorsed by the
+> Iris Solutions Team.
+>
+> - Active development of the original Matlab toolbox ended in 2024. The original repository is
+>   [IRIS-Solutions-Team/IRIS-Toolbox](https://github.com/IRIS-Solutions-Team/IRIS-Toolbox), and
+>   the team now develops the Python package
+>   [irispie](https://github.com/IRIS-Solutions-Team/irispie).
+> - This fork starts from the upstream `bleeding` branch (Release 20230622 plus later fixes).
+>   The `bleeding` branch here stays an untouched copy of upstream; the maintained code is on
+>   `main`.
+> - Every difference from upstream is listed in [CHANGES.md](CHANGES.md). The fork's version is
+>   in [VERSION](VERSION) and follows [semantic versioning](https://semver.org); the original
+>   release number (20230622) is kept unchanged so existing code that checks it keeps working.
+> - Questions and bug reports about this fork go to its
+>   [issues](https://github.com/Nic2020/IRIS-Toolbox/issues), not to the original team.
+> - Licence: the original BSD 3-clause licence, see [licence.txt](licence.txt).
+
 # Iris Toolbox for macroeconomic modeling
 
 The Iris Toolbox is a macroeconomic modeling package for
