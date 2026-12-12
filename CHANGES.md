@@ -5,7 +5,7 @@ the upstream Iris Toolbox for Matlab
 ([IRIS-Solutions-Team/IRIS-Toolbox](https://github.com/IRIS-Solutions-Team/IRIS-Toolbox)).
 The original release number reported by `iris.release` stays 20230622.
 
-## 1.0.0 (unreleased)
+## 1.0.0 (2026-12-12)
 
 Base: upstream `bleeding` at `0a1bd29d` (2024-04-17), which is Release 20230622 plus 12 later
 upstream commits.
