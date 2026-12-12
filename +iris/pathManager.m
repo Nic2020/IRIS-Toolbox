@@ -91,6 +91,10 @@ function allp = local_generatePath(root)
         if startsWith(string(name), ["+", ".", "*", "@", "-", "#"])
             continue
         end
+        % Exclude the tests and examples, which are run, not called
+        if any(strcmp(name, ["tests", "examples"]))
+            continue
+        end
         allp{end+1} = fullfile(root, char(name));
     end
     %)
