@@ -13,6 +13,12 @@ following [semantic versioning](https://semver.org). The release number reported
 - Runnable examples in `examples/`: `demo_equation_order.m` and `demo_equation_order_panel.m`.
 - `iris.startup` no longer puts the folders `tests` and `examples` on the search path
   (`+iris/pathManager.m`).
+- Fix: when `iris.startup` removes another copy of the toolbox from the search path, it now also
+  removes that copy's `dates/DaterConstructors` or `dates/NumericConstructors` folder, which was
+  left behind (`+iris/pathManager.m`; test `tests/test_path_manager.m`).
+- The tests run on GitHub for every push to `main` and every pull request
+  (`.github/workflows/test.yml`). The upstream release workflows, which served the original
+  team's release process only, are removed.
 
 ## 1.0.0 (2026-12-12)
 
