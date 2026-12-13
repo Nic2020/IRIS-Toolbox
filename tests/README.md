@@ -15,6 +15,7 @@ or, with the toolbox already started, `runtests("tests")`.
 | File | What it tests |
 |---|---|
 | `test_kalman_triangular.m` | The `Triangular` option of `kalmanFilter`: against an exact reference, against the default, through `loglik` and `estimate`, with parameter variants, missing observations, overridden shock means and a unit root |
+| `test_path_manager.m` | The search path set up by `iris.startup`: `tests` and `examples` never added; removing another copy of the toolbox removes all its folders |
 | `check_default_bitwise.m` | Not a test: compares the default outputs of `kalmanFilter`, bit for bit, between two versions of the toolbox (see the file) |
 | `private/` | Helpers used by the tests: `reference_smoother.m` (an exact stacked least-squares smoother) and `flatten_output.m` |
 

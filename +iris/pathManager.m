@@ -22,7 +22,7 @@ if strcmpi(req, 'cleanUp')
     reportRootsRemoved = { };
     for i = 1 : numel(listRoots)
         ithRoot = fileparts(listRoots{i});
-        allp = local_generatePath(ithRoot);
+        allp = [local_generatePath(ithRoot), local_dateConstructors(ithRoot)];
         local_removePath(allp{:}, ithRoot);
         if ~strcmpi(ithRoot, root)
             reportRootsRemoved{end+1} = ithRoot; %#ok<AGROW>
@@ -55,7 +55,7 @@ elseif strcmpi(req, 'addCurrentSubs')
 elseif strcmpi(req, 'removeCurrentSubs');
     % Remove subfolders within the current root from the temporary
     % and permanent search paths.
-    allp = local_generatePath(root);
+    allp = [local_generatePath(root), local_dateConstructors(root)];
     local_removePath(allp{:});
     varargout{1} = allp;
 
@@ -75,6 +75,15 @@ function local_removePath(varargin)
     warning('off', 'MATLAB:rmpath:DirNotFound');
     rmpath(varargin{:});
     warning(status);
+end%
+
+
+function allp = local_dateConstructors(root)
+    % The two dates constructor folders, of which addCurrentSubs adds one
+    allp = {
+        fullfile(root, 'dates', 'DaterConstructors')
+        fullfile(root, 'dates', 'NumericConstructors')
+    }';
 end%
 
 
