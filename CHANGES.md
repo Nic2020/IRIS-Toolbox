@@ -19,6 +19,11 @@ following [semantic versioning](https://semver.org). The release number reported
 - The tests run on GitHub for every push to `main` and every pull request
   (`.github/workflows/test.yml`). The upstream release workflows, which served the original
   team's release process only, are removed.
+- Fix: `kalmanFilter` no longer stops with an index error on a model
+  with transition variables marked as observed (`x@`). The data of those variables are read in
+  place of the measurement variables, as the filter expects; `estimate` prepares its data the same
+  way (`Legacy/@model/getKalmanDataNames.m`;
+  test `tests/test_observed_transition.m`; issue #1).
 
 ## 1.0.0 (2026-12-12)
 
